@@ -82,8 +82,8 @@ scripts/build_native.sh ~/.local/robotraconteur-go
 ```
 
 The script downloads the Robot Raconteur core source and builds it as a
-static library. By default it uses the commit CI tests,
-`d8a4b228`: 1.3.0 plus #498 and the MinGW-w64 support of #497. It then builds this repository's native
+static library. By default it uses the release CI tests,
+`v1.3.1`. It then builds this repository's native
 library and the generator, and installs everything:
 
 | Installed file | Purpose |
@@ -98,7 +98,7 @@ These environment variables change what the script does:
 | Variable | Default | Meaning |
 |----------|---------|---------|
 | `RR_SRC` | (download) | Use this Robot Raconteur core checkout instead of downloading one |
-| `RR_GIT_URL`, `RR_GIT_REF` | `https://github.com/robotraconteur/robotraconteur.git`, `d8a4b228…` | Core repository and tag, branch or commit to download. The script stops if the fetch fails, and builds exactly the fetched commit |
+| `RR_GIT_URL`, `RR_GIT_REF` | `https://github.com/robotraconteur/robotraconteur.git`, `v1.3.1` | Core repository and tag, branch or commit to download. The script stops if the fetch fails, and builds exactly the fetched commit |
 | `BUILD_DIR` | `./build-native` | Build directory; it can be deleted after installing |
 | `BUILD_TYPE` | `Release` | CMake build type |
 | `JOBS` | number of CPUs | Parallel compile jobs. The SWIG wrapper is a very large file, so use 1-2 on machines with little memory |
@@ -147,7 +147,7 @@ file therefore carries a fingerprint of the installed archives
 Go relinks your programs automatically.
 
 **Versions.** The committed SWIG wrapper is generated from a specific core
-version (currently 1.3.0, see `scripts/regen_swig.sh`). Build the native
+version (currently 1.3.1, see `scripts/regen_swig.sh`). Build the native
 libraries from that version, or from a later one that keeps the same SWIG
 interface. A mismatch usually shows up as compile errors in
 `native/gen/*/RobotRaconteurGo_wrap.cxx` while running `build_native.sh`, not later.
@@ -176,8 +176,7 @@ cgo needs a GCC-compatible C++ compiler on Windows, so the core and the
 native library are built with MinGW-w64 rather than MSVC. The core
 supports MinGW-w64 from
 [robotraconteur#497](https://github.com/robotraconteur/robotraconteur/pull/497)
-on. That change is not yet in a release (1.3.0 does not have it), but the
-build script's default core commit includes it.
+on, first released in 1.3.1 (the build script's default).
 
 Native build with [MSYS2](https://www.msys2.org) (in the "MSYS2 MINGW64" shell):
 
