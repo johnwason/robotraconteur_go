@@ -10,10 +10,10 @@ permissions:
   contents: read
 
 env:
-  # Robot Raconteur core: 1.3.0 plus the MinGW-w64 support of #497 (needed by
-  # the Windows builds; not yet in a release).
+  # Robot Raconteur core: release 1.3.2 (includes the MinGW-w64 support of #497
+  # needed by the Windows builds).
   RR_REPO: robotraconteur/robotraconteur
-  RR_REF: d8a4b22855bda54d2670038b2dbdc10caea9ba4d
+  RR_REF: 124b1cb802a3784e92e1807015218dfde7f5c8a7
 
 jobs:
   linux:
@@ -120,7 +120,7 @@ jobs:
           cat > go.mod <<EOF
           module example.com/reynard
           go 1.27
-          require github.com/robotraconteur/robotraconteur_go v0.1.1
+          require github.com/robotraconteur/robotraconteur_go v0.1.2
           replace github.com/robotraconteur/robotraconteur_go => ../robotraconteur_go
           EOF
           sed -i 's#github.com/robotraconteur/robotraconteur_go/examples/reynard_the_robot#example.com/reynard#g' \
@@ -175,7 +175,7 @@ jobs:
           cat > go.mod <<EOF
           module example.com/reynard
           go 1.27
-          require github.com/robotraconteur/robotraconteur_go v0.1.1
+          require github.com/robotraconteur/robotraconteur_go v0.1.2
           replace github.com/robotraconteur/robotraconteur_go => ../robotraconteur_go
           EOF
           sed -i 's#github.com/robotraconteur/robotraconteur_go/examples/reynard_the_robot#example.com/reynard#g' \
