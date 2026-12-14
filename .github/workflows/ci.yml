@@ -10,10 +10,12 @@ permissions:
   contents: read
 
 env:
-  # Robot Raconteur core: after release 1.3.2, with the JSON codec (includes the MinGW-w64 support of #497
-  # needed by the Windows builds).
-  RR_REPO: robotraconteur/robotraconteur
-  RR_REF: 6777bf68772cd88470f3cd7d3b1e03e152e8a830
+  # Robot Raconteur core: the json-swig branch of johnwason/robotraconteur, which adds Json.i and
+  # boost_string_ref.i to the core SWIG files, on master after release 1.3.2 with the JSON codec (and the
+  # MinGW-w64 support of #497 needed by the Windows builds). Move back to robotraconteur/robotraconteur
+  # once that branch is merged.
+  RR_REPO: johnwason/robotraconteur
+  RR_REF: f98db91d34e9f3d626ec17e2a2d88e9b6b9b40c0
 
 jobs:
   linux:
