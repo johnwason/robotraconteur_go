@@ -1663,6 +1663,12 @@ SWIGINTERN void RobotRaconteur_RobotRaconteurNode_PostToThreadPool(RobotRaconteu
 
 namespace RobotRaconteur
 {
+typedef std::string JsonText;
+}
+
+
+namespace RobotRaconteur
+{
 /** @brief A value decoded from a JSON document, and its type from the document root `$type` */
 struct JsonDecodedDocument
 {
@@ -47194,7 +47200,7 @@ _gostring_ _wrap_WrappedJsonCodec_EncodeDocument_robotraconteurswig_c5c22f970bcf
   boost::string_ref arg3 ;
   boost::intrusive_ptr< RobotRaconteur::MessageElement > temp2 ;
   std::string temp3 ;
-  std::string result;
+  RobotRaconteur::JsonText result;
   _gostring_ _swig_go_result;
   
   arg1 = *(RobotRaconteur::JsonCodec **)&_swig_go_0; 
@@ -47225,7 +47231,7 @@ _gostring_ _wrap_WrappedJsonCodec_EncodeValue_robotraconteurswig_c5c22f970bcf6f1
   boost::string_ref arg3 ;
   boost::intrusive_ptr< RobotRaconteur::MessageElement > temp2 ;
   std::string temp3 ;
-  std::string result;
+  RobotRaconteur::JsonText result;
   _gostring_ _swig_go_result;
   
   arg1 = *(RobotRaconteur::JsonCodec **)&_swig_go_0; 
@@ -47332,7 +47338,7 @@ _gostring_ _wrap_WrappedJsonCodec_EncodeMessage_robotraconteurswig_c5c22f970bcf6
   RobotRaconteur::JsonCodec *arg1 = (RobotRaconteur::JsonCodec *) 0 ;
   boost::intrusive_ptr< RobotRaconteur::Message > *arg2 = 0 ;
   boost::intrusive_ptr< RobotRaconteur::Message > temp2 ;
-  std::string result;
+  RobotRaconteur::JsonText result;
   _gostring_ _swig_go_result;
   
   arg1 = *(RobotRaconteur::JsonCodec **)&_swig_go_0; 
@@ -47357,7 +47363,7 @@ _gostring_ _wrap_WrappedJsonCodec_EncodeMessageEntry_robotraconteurswig_c5c22f97
   RobotRaconteur::JsonCodec *arg1 = (RobotRaconteur::JsonCodec *) 0 ;
   boost::intrusive_ptr< RobotRaconteur::MessageEntry > *arg2 = 0 ;
   boost::intrusive_ptr< RobotRaconteur::MessageEntry > temp2 ;
-  std::string result;
+  RobotRaconteur::JsonText result;
   _gostring_ _swig_go_result;
   
   arg1 = *(RobotRaconteur::JsonCodec **)&_swig_go_0; 
@@ -47382,7 +47388,7 @@ _gostring_ _wrap_WrappedJsonCodec_EncodeMessageElement_robotraconteurswig_c5c22f
   RobotRaconteur::JsonCodec *arg1 = (RobotRaconteur::JsonCodec *) 0 ;
   boost::intrusive_ptr< RobotRaconteur::MessageElement > *arg2 = 0 ;
   boost::intrusive_ptr< RobotRaconteur::MessageElement > temp2 ;
-  std::string result;
+  RobotRaconteur::JsonText result;
   _gostring_ _swig_go_result;
   
   arg1 = *(RobotRaconteur::JsonCodec **)&_swig_go_0; 
