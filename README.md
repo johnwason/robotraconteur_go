@@ -83,7 +83,7 @@ scripts/build_native.sh ~/.local/robotraconteur-go
 
 The script downloads the Robot Raconteur core source and builds it as a
 static library. By default it uses the commit CI tests,
-`4c142d62` of the `json-swig` branch of johnwason/robotraconteur: master after the 1.3.2 release, with the JSON
+`578483c8` of the `json-swig` branch of johnwason/robotraconteur: master after the 1.3.2 release, with the JSON
 codec, plus the core SWIG files for it, which are not merged upstream yet. It then builds this repository's native
 library and the generator, and installs everything:
 
@@ -99,7 +99,7 @@ These environment variables change what the script does:
 | Variable | Default | Meaning |
 |----------|---------|---------|
 | `RR_SRC` | (download) | Use this Robot Raconteur core checkout instead of downloading one |
-| `RR_GIT_URL`, `RR_GIT_REF` | `https://github.com/johnwason/robotraconteur.git`, `4c142d62…` (json-swig: after 1.3.2, with the JSON codec and its SWIG files) | Core repository and tag, branch or commit to download. The script stops if the fetch fails, and builds exactly the fetched commit |
+| `RR_GIT_URL`, `RR_GIT_REF` | `https://github.com/johnwason/robotraconteur.git`, `578483c8…` (json-swig: after 1.3.2, with the JSON codec and its SWIG files) | Core repository and tag, branch or commit to download. The script stops if the fetch fails, and builds exactly the fetched commit |
 | `BUILD_DIR` | `./build-native` | Build directory; it can be deleted after installing |
 | `BUILD_TYPE` | `Release` | CMake build type |
 | `JOBS` | number of CPUs | Parallel compile jobs. The SWIG wrapper is a very large file, so use 1-2 on machines with little memory |
@@ -148,7 +148,7 @@ file therefore carries a fingerprint of the installed archives
 Go relinks your programs automatically.
 
 **Versions.** The committed SWIG wrapper is generated from a specific core
-version (currently `4c142d62`, the json-swig branch of johnwason/robotraconteur, see `scripts/regen_swig.sh`). Build the native
+version (currently `578483c8`, the json-swig branch of johnwason/robotraconteur, see `scripts/regen_swig.sh`). Build the native
 libraries from that version, or from a later one that keeps the same SWIG
 interface. A mismatch usually shows up as compile errors in
 `native/gen/*/RobotRaconteurGo_wrap.cxx` while running `build_native.sh`, not later.

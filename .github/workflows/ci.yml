@@ -15,7 +15,7 @@ env:
   # MinGW-w64 support of #497 needed by the Windows builds). Move back to robotraconteur/robotraconteur
   # once that branch is merged.
   RR_REPO: johnwason/robotraconteur
-  RR_REF: 4c142d629b8f4c0f04d8c23bddfde59413c47108
+  RR_REF: 578483c8f09d6c269876ff3359dda4ca24ce088e
 
 jobs:
   linux:
