@@ -2,6 +2,7 @@ name: CI
 
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
 # The jobs only read the repository; artifacts and caches use the runner's
